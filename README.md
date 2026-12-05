@@ -1,8 +1,11 @@
 # BikeRental API
 
 Backend for a bike rental service: ASP.NET Core Web API, .NET 8,
-Entity Framework Core 8 and SQLite. Built for the Backend Programming
-course (TT00BW43) and used as the backend for the frontend course project.
+Entity Framework Core 8 and SQLite.
+
+**Frontend:** [BikeRentalFrontend (Polku)](https://github.com/ctSleeping/BikeRentalFrontend),
+an HTML, CSS and JavaScript user interface for browsing bikes and managing
+them as an admin.
 
 ## Getting started
 
@@ -45,8 +48,10 @@ New users registered through the API are always Customers.
 ## Using the API from a frontend
 
 - Base URL: `http://localhost:5260`
-- CORS allows `http://localhost:5173`. For a different frontend address,
-  change the `WithOrigins(...)` line in `Program.cs`.
+- CORS allows `http://localhost:5173`, `http://localhost:5500` and
+  `http://127.0.0.1:5500` (VS Code Live Server, used by
+  [BikeRentalFrontend](https://github.com/ctSleeping/BikeRentalFrontend)).
+  For a different frontend address, change the `WithOrigins(...)` line in `Program.cs`.
 - Log in with `POST /api/auth/login` and send the returned token on
   protected requests: `Authorization: Bearer <token>`. Tokens are valid
   for 2 hours.
